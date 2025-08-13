@@ -1,4 +1,4 @@
-FROM python:3.10
+FROM python:3.10-slim
 
 RUN pip install cython addok==1.0.3 addok-fr==1.0.1 addok-france==1.1.3 addok-csv==1.0.1 addok-sqlite-store==1.0.1 gunicorn==20.1.0
 
