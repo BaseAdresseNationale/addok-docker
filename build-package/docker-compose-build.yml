@@ -14,7 +14,7 @@ services:
     volumes:
       - ../dist:/data
   addok-importer-redis-save:
-    image: redis:7
+    image: redis:8
     command: redis-cli -h redis -p 6379 shutdown save
     links:
       - addok-importer-redis:redis
